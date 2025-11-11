@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.group{
+    height: 100vh;
+    display: grid;
+   
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    
+    /* row-gap: columngap; */
+}
+.box{
+    width: 500px;
+    height: 500px;
+}
+
+.box1{
+   background-color: blue;
+}
+
+.box2{
+    background-color: black;
+}
+
+.box3{
+    background-color: blueviolet;
+}
+
+.box4{
+    background-color: aqua;
+}
+

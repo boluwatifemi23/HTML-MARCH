@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: navy;
+}
+
+.grid-cont{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px 1fr));
+    grid-auto-rows: 200px;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+
+
+.card img{
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.cardtall{
+    grid-row: span 2;
+}
+
+.cardwide{
+    grid-column: span 2;
+}

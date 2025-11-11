@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Moving in Square Pattern</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* background-color: #f0f0f0; */
+        }
+        
+        .container {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            border: none;
+        }
+        
+        .box {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-color: rebeccapurple;
+            border-radius: 5px;
+            animation: Uche 6s infinite linear;
+            left: 0;
+            top: 0;
+        }
+        
+        @keyframes Uche {
+            /* Start at top-left corner */
+            0% {
+                left: 0;
+                top: 0;
+            }
+            
+            /* Move to top-right corner */
+            25% {
+                left: calc(100% - 50px);
+                top: 0;
+            }
+            
+            /* Move to bottom-right corner */
+            50% {
+                left: calc(100% - 50px);
+                top: calc(100% - 50px);
+            }
+            
+            /* Move to bottom-left corner */
+            75% {
+                left: 0;
+                top: calc(100% - 50px);
+            }
+            
+            /* Back to top-left corner (starting point) */
+            100% {
+                left: 0;
+                top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box"></div>
+    </div>
+</body>
+</html>

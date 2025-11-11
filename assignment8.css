@@ -1,0 +1,537 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cont{
+    overflow-x: hidden;
+}
+
+.div1{
+    height: 150px;
+    width: 100vw;
+    background-color: white;
+}
+
+.div1a{
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    position: absolute;
+    left: 8%;
+    top: 5%;
+    
+    
+}
+
+.dog{
+    font-size: 25px;
+}
+
+.dog:hover{
+    color: aqua;
+}
+
+.bird{
+    font-size: 30px;
+    
+}
+
+.ok{
+    position: absolute;
+    left: 90%;
+    top: 492%; 
+}
+
+.ko{
+    position: absolute;
+    left: 93%;
+    top: 492%;
+}
+
+.bird:hover{
+    color: aqua;
+}
+
+.bento{
+    position: absolute;
+    top: 2%;
+    left: 45%;
+    font-family: Segoe UI ;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 45px;
+}
+.div2{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: absolute;
+    top: 10% ;
+    left: 48%;
+}
+
+.p1{
+    font-family: Alegreya Sans;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 21px;
+    /* text-decoration: none; */
+    /* text-underline-offset: 10px; */
+}
+
+.p1link{
+    color: black;
+    text-decoration: none;
+    border-bottom: 2px solid black;
+    padding-bottom: 1px;
+}
+
+.p2{
+    font-family: Alegreya Sans;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 21px;
+    
+} 
+
+.p2link{
+    color: black;
+    text-decoration: none;
+}
+
+.p2link:hover{
+    text-decoration: underline;
+    text-underline-offset: 6px;
+
+}
+
+.btn1{
+    margin-left: 1400px;
+    padding: 20px;
+    height: 40px;
+    width: 130px;
+    border-radius: 5px;
+    font-family: Open Sans ;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: mediumblue;
+    border: none;
+}
+
+.btnlink{
+    position: absolute;
+    top: 20%;
+    right: 2%;
+    color: white;
+    text-decoration: none;
+}
+
+.div3{
+    width: 100vw;
+    height: 950px;
+    background-image: linear-gradient(to right,rgba(0, 0, 0, 0.877),rgba(0, 0, 0, 0.753),rgba(0, 0, 0, 0.685),rgba(0, 0, 0, 0.616),rgba(0, 0, 0, 0.541),rgba(128, 128, 128, 0.973)); 
+}
+
+.div3a{
+    width: 75px;
+    height: 75px;
+    background-color: black;
+    color: white;
+    font-family: Suez One;
+    font-weight: 900;
+    font-size: 80px;
+    line-height: 30px;
+    position: absolute;
+    top: 25%;
+    left: 9%;
+}
+
+.u{
+    position: absolute;
+    top: 2%;
+    left: 5%;
+}
+
+.b{
+    position: absolute;
+    left: 95%;
+    top: 13%;
+}
+
+.w{
+    position: absolute;
+    left: 20%;
+    top: 30%;
+}
+
+.y{
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 29%;
+    left: 14%;
+
+}
+
+.ii{
+    text-decoration: none;
+    color: white;
+    font-family: Open Sans;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.ii:hover{
+    text-decoration: underline;
+}
+
+.or{
+    border: 1px solid white;
+    width: 15px;
+}
+
+.h1a{
+    font-family: Alegreya Sans;
+    font-weight: 700;
+    font-size: 64px;
+}
+
+.divh1{
+    position: absolute;
+    top: 37%;
+    left: 8%;
+}
+
+.h1aa{
+    text-decoration: none;
+    color: white;
+}
+
+.h1aa:hover{
+    color: grey;
+}
+
+.bur{
+    position: absolute;
+    top: 62%;
+    left: 8%;
+}
+
+.maj{
+    font-size: 15px;
+    
+}
+
+.kol{
+    color: whitesmoke;
+}
+
+.bro{
+    position: absolute;
+    top: 112%;
+    left: 8%;
+}
+
+.uy{
+   color: rgba(255, 255, 255, 0.875);
+   font-size: 25px;
+   font-weight: 500;
+   line-height: 30px;
+}
+
+.yo{
+    position: absolute;
+    top: 118%;
+    left: 8%;
+}
+
+.ro{
+    width: 28%;
+    height: 39%;
+    background-color: dimgray;
+    position: absolute;
+    top: 25%;
+    left: 65%;
+}
+
+.yaa{
+   position: absolute;
+   top: 30%;
+   left: 70%;
+}
+
+.kn{
+    border-radius: 6px;
+    width: 100px;
+}
+
+.fu{
+    font-family: Alegreya Sans;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    font-weight: 700;
+    position: absolute;
+    top: 15%;
+    left: 10%;
+    text-decoration: underline;
+    text-underline-offset: 7px;
+}
+
+.ol{
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    border-radius: 4px;
+    position: absolute;
+    top: 30% ;
+    left: 10%;
+}
+
+.ppp{
+    font-family: Suez One;
+    color: rgb(255, 255, 255);
+    font-weight: 800;
+    font-size: 12px;
+    line-height: 24px;
+    position: absolute;
+    left: 38%;
+    top: 10%;
+}
+.po{
+    border: 1px solid rgb(182,182,182); 
+    width: 16px;
+    position: absolute;
+    top: 35%;
+    left: 20%;
+}
+
+.sep{
+    font-family: Open Sans;
+    font-weight: 900;
+    line-height: 50px;
+    font-size: 20px;
+    position: absolute;
+    top:27% ;
+    left: 26% ;
+}
+
+.tem{
+    color: rgb(182,182,182);
+    
+}
+
+.tem > p:hover{
+    color: whitesmoke;
+    text-decoration: underline;
+    
+}
+
+.iu{
+    font-family: Alegreya Sans;
+    font-weight: 700;
+    font-size: 23px;
+    line-height: 23px;
+    color: white;
+    position: absolute;
+    top:45% ;
+    left: 10%;
+}
+
+.iu:hover{
+     color: rgba(255, 255, 255, 0.5);
+}
+
+.ui{
+    text-decoration: none;
+}
+
+.abe{
+    font-family: Alegreya Sans;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.875);
+    position: absolute;
+    top: 73%;
+    left: 10%;
+}
+
+.went{
+    font-family: Alegreya Sans ;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+    position: absolute;
+    top: 80%;
+    left: 10%;
+}
+
+.ro1{
+    width: 28%;
+    height: 39%;
+    background-color: dimgray;
+    position: absolute;
+    top: 60%;
+    left: 65%;
+}
+
+.ro2{
+    width: 28%;
+    height: 39%;
+    background-color: dimgray;
+    position: absolute;
+    top: 95%;
+    left: 65%;
+}
+
+.ro3{
+    width: 100%;
+    height: 15%;
+    background-color: dimgray;
+    position: absolute;
+    top: 100%;
+    left: 0%;
+}
+
+.blog.cont{
+    width: 100%;
+}
+
+.wrap{
+    padding: 50px;
+}
+
+.blog-post{
+    width: 32%;
+    height: 550px;
+    float: left;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.blog-img{
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.category{
+    font-family: Open Sans;
+    font-size: 16px;
+    font-weight: 400;
+    color: dimgray;
+    margin-top: 15px;
+    margin-left: 28px;
+}
+
+.category:hover{
+    color: black;
+}
+
+
+.a5{
+    text-decoration: none;
+}
+
+.a5:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+.blog-title{
+    font-family: Alegreya Sans;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.blog-date{
+    font-size: 14px;
+    color: dimgray;
+}
+
+.blog-description{
+    font-size: 17px;
+    color: rgb(102, 103, 109);
+    
+}
+
+.blog-post:last-child{
+    margin-right: 0;
+}
+
+.ablog{
+    text-decoration: none;
+    color: black;
+}
+
+.ablog:hover{
+    color: dimgray;
+}
+
+.up{
+    width: 20px;
+    height: 20px;
+    background-color: black;
+    position: absolute;
+    top: 153%;
+}
+
+.up1{
+    color:white;
+    margin-left: 5px;
+    margin-top: 9px;
+}
+
+.divbtn{
+  width: 20%;
+  height: 13%;
+  border: none;
+  background-color: blue;
+  margin-top: 500px;
+  margin-left: 200px;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.pbtn{
+    color: white;
+    font-size: 15px;
+
+}
+
+.none{
+text-decoration: none;
+}
+
+.d1{
+    width: 100vw;
+    height: 40%;
+    padding-bottom: 0%;
+    background-color: white;
+}
+
+.sp{
+ margin: 25% 5% 8% ;
+ font-family: hg-grotesk, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+font-size: 35px;
+font-weight: 700;
+}
+
+.ps{
+    color: black;
+    text-decoration: none;
+}
+
+.di{
+    margin: 28%;
+    margin-top: -10%;
+    font-weight: 700;
+    font-family: "Alegreya Sans";
+    display: flex;
+    gap: 250px;
+}
+
+

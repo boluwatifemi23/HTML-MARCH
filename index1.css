@@ -1,0 +1,17 @@
+body{font-family: 'Times New Roman', Times, serif;
+}
+
+
+.sendersaddress{text-align: start;
+
+}
+
+.receipientaddress{text-align: end;
+
+}
+
+h1{text-align: center;color: aliceblue;background-color: blue;
+    border: 7px ridge red;
+    border-radius: 30px;
+
+}

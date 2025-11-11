@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    animation-name: baby;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+}
+
+@keyframes baby {
+    0%{
+        transform: translate(0px, 0px);
+        background-color: brown;
+    }
+
+    25%{
+        transform: translate(200px, 0px);
+        background-color: blueviolet;
+    }
+
+    50%{
+        transform: translate(200px, 200px);
+        background-color: pink;
+    }
+
+    75%{
+        transform: translate(0px, 200px);
+        background-color: aquamarine;
+    }
+    
+}

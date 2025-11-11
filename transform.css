@@ -1,0 +1,34 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    transform: scale(6);
+}
+
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+   transform: translate(250px, 270px);
+}
+
+.box1:hover{
+    transform: translate(30px);
+    transition: all 3s ease-in-out;
+}
+
+
+
+
+/* different values for transform property are
+scale- scale, scalex, scale y
+translate
+rotate
+skew
+matrix */

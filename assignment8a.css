@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.div1{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+    margin-bottom:  -330px;
+
+}
+
+.div2{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: 5px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+    margin-bottom:  -330px;
+
+}
+
+.div3{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+
+}
+
+.div4{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+
+}
+
+.div5{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+
+
+}
+
+.div6{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+}
+
+.div7{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+}
+
+.div8{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+}
+
+.div9{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;
+}
+
+.div10{
+    width: 30%;
+    margin: 15px;
+    margin-bottom: -330px;
+    box-sizing: border-box;
+    float: left;
+    padding: 20px;}
+.h{
+    width: 100%;
+    font-family: "Alegreya Sans";
+    font-size: 30px;
+    margin-bottom: 20px;
+
+
+}
+.ha{
+    color: black;
+    text-decoration: none;
+
+}
+
+.ha:hover{
+    color: grey;
+}
+
+.sm{
+    width:100%;
+    font-family: "Alegreya Sans";
+    color: grey;
+    font-weight: 500;
+    size: 14px;
+    margin-bottom: 20px;
+}
+
+.sm1{
+    width: 100%;
+    height: 400px;
+    font-family: Open Sans;
+    color: 
+    rgb(102, 103, 109);
+    font-weight: 400;
+    font-size: 18px;
+
+
+}
+
+.im{
+    width: 100%;
+    height: auto;
+
+}
+
+.container{
+    width: 90%;
+    margin:0 auto;
+    overflow: hidden;
+}
+
+.div1a{
+    width: 50px;
+    height: 30px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+
+}
+
+.divv{
+    display: flex;
+    color: white;
+    font-family: Suez One;
+    font-weight: 900;
+    font-size: 19px;
+}
+
+.p1{
+    font-family: Open Sans;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.yeah{
+    text-decoration: none;  
+}
+
+.yeah1{
+    text-decoration: none;
+    color: grey;
+}
+
+.yeah1:hover{
+    text-decoration: underline;
+    color: black;
+    text-underline-offset: 4px;
+}
+
+.d{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+

@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wiki{
+    position: absolute;
+    right: 40%;
+    top: 40%;
+}
+
+.lang1{
+    position: absolute;
+    left: 35%;
+    top: 32%;
+}
+
+.lang1a{
+    
+    color: blue;
+}
+
+.lanl{
+    text-decoration: none;
+
+}
+
+
+
+.lan2{
+    color: grey;
+}
+
+.lang2{
+    position: absolute;
+    left: 30%;
+    top: 42%;
+}
+
+.lang3{
+    position: absolute;
+    left: 29%;
+    top: 52%;
+}
+
+.lang4{
+    position: absolute;
+    left: 32%;
+    top: 62%;
+}
+
+.lang5{
+    position: absolute;
+    left: 35%;
+    top: 72%;
+}
+
+.lang6{
+    position: absolute;
+    right: 35%;
+    top: 32%;
+}
+
+.lang7{
+    position: absolute;
+    right: 30%;
+    top: 42%;
+}
+
+.lang8{
+    position: absolute;
+    right: 29%;
+    top: 52%;
+}
+
+.lang9{
+    position: absolute;
+    right: 32%;
+    top: 62%;
+}
+
+.lang10{
+    position: absolute;
+    right: 35%;
+    top: 72%;
+}
+
+.head{
+    position: absolute;
+    left: 45%;
+    top: 20%;
+    font-family: "Linux Libertine", "Hoefler Text", Georgia, "Times New Roman", Times, serif;
+    font-size: 32px;
+
+}
+
+.head1{
+    font-size: 15px ;
+    font-weight: 400;
+
+}
+
+.btn{
+    width: 35%;
+    height: 60px;
+    /* border: 2px solid grey; */
+    position: absolute;
+    top: 82%;
+    left: 33%;
+    display: flex;
+}
+
+.btn>input{
+    height: 40px;
+    width: 90%;
+    outline: 0;
+    border-radius: 0;
+    border: 0.5px solid;
+}
+
+.btn>input::placeholder{
+    padding-left: 470px;
+}
+
+
+.btn>span{
+    width: 8%;
+    height: 40px;
+    background-color: blue;
+    color: white;
+    padding: 10px;
+}
+
+.lang-cont{
+    text-align: center;
+    padding: 5px 15px;
+    /* border: 2px solid black; */
+}
+
+.lang-cont:hover{
+    background-color: rgba(128, 128, 128, 0.432);
+
+    .lanl{
+        text-decoration: underline;
+        color: blue;
+    }
+}
+
+.hr-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    /* border: 1px solid; */
+position: absolute;
+top: 90%;
+left: 34%;
+}
+/* :horizontal-align-items */
+/* :vertical-justify-content */
+.hr-div{
+    width: 400px;
+    height: 40px;
+    border: 1px solid;
+    color: grey;
+    
+}
+
+hr{
+    width: 70px;
+}
+
+.h{
+    color: blue;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    position: absolute;
+    left: 30%;
+    top: 20%;
+}
+
+.c{
+    width: 95vw;
+    position: absolute;
+    top: 100%;
+    left: 2%;
+}
+
+.d{
+    position: absolute;
+    top: 110%;
+}
+
+.u{
+    position: relative;
+    left: 60px;
+    top: 9% ;
+    line-height: 1.6;
+    display: inline;
+    align-items: center;
+}
+
+/* .contt{
+    /* width: 90%; */
+    /* margin:0 auto;
+    overflow: hidden;
+} */

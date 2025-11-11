@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+p{
+  width: 400px;
+  height: 400px;
+  background-color: black;
+  border: 5px solid blueviolet;
+  color: aquamarine;
+  /* padding: 20px;  */
+  /* padding for one value affects all sides */
+  padding: 20px 20px 30px 40px;
+   /* padding for two values affects top and bottom, left and right */
+   /* margin: 20px; */
+   /* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   } */
+
+   /* block level elements */
+   /* div,p,table,section,article,footer,header,section,aside,nav */
+
+   /* inline elements */
+   /* i,button,span,img,audio,video,iframe,tt,code,a */
+
+}

@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    right: 50%;
+    top: 50%;
+
+}
+
+.box1{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    right: 30%;
+    top: 30%;
+}
+
+.box2{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    left: 10%;
+    top: 10%;
+}
+
+.parent{
+    width: 50vw;
+    height: 50vh;
+    border: 2px solid black;
+    position: relative;
+}
+
+.box4{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    /* position: absolute; */
+    left: 10%;
+    top: 60%;
+}
+
+/* positioning
+1. relative
+2. absolute
+3. sticky
+4. static
+5. fixed */

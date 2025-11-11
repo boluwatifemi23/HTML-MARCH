@@ -1,0 +1,400 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 30px;
+    position: fixed;
+    /* top: 0;
+left: 0; */
+width: 100vw;
+background-color: white;
+}
+h2{
+    color: hsl(0,73%,53%);
+    font-size: 35px;
+    font-family: Segoe UI ;
+}
+
+
+
+.div1, ul li a{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black; 
+}
+.div1{
+    gap: 10px;
+}
+.blog{
+    color: hsl(0,73%,53%);
+
+}
+
+.logo{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-decoration: none;
+    font-size: 23px;
+}
+
+.logo li a:hover{
+    text-decoration: none;
+    color: red;
+    text-decoration: underline;
+
+    
+}
+
+.button1{
+    padding: 20px 20px;
+    border-radius: 30px;
+    border: none;
+}
+
+.button1:hover{
+    border: 3px solid white;
+    outline: 4px solid grey;
+}
+
+.button2{
+    padding: 15px 17px;
+    border-radius: 40px;
+    border: none;
+    font-weight: 700;
+    font-size: 20px;
+    background-color:hsl(0,73%,53%);
+    color: white;
+}
+
+.button2:hover{
+    border: 3px solid white;
+    outline: 4px solid hsl(0,73%,53%);
+}
+
+.damilola{
+    font-size: 60px;
+    padding: 80px 200px 15px;
+}
+
+.ola{
+    font-size: 30px;
+    padding: 0px 80px 0px 200px ;
+    
+}
+
+.babe{
+    text-decoration: underline;
+    color: crimson;
+}
+
+.babe:hover{
+    text-decoration: underline;
+    color: firebrick;
+}
+
+.class12{
+    border-top: 0px solid grey;
+    width: 77%;
+    margin: auto;
+    margin-top: 50px;
+
+}
+
+.flex{
+    padding: 40px 80px 0px 200px;
+
+
+}
+.c{
+    padding: 15px;
+    border-radius: 30px;
+    background-color: crimson;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+    margin-right: 20px;
+}
+
+.rose{
+    padding: 15px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 19px ;
+    color: gray;
+    margin-right: 20px;
+    background-color: white;
+}
+.rose:hover{
+    border: 3px solid crimson;
+    color: crimson;
+}
+.gold{
+    color: gray;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.gold:hover{
+    color: crimson;
+}
+
+.usman{
+    text-decoration: none;
+}
+.usman h1{
+    padding: 70px 80px 0px 200px ;
+    color: black;
+}
+
+.usman h1:hover{
+    text-decoration: none;
+    color: crimson;
+}
+
+.bambam{
+    padding: 10px 80px 20px 200px;
+    font-size: 25px;  
+}
+
+.name{
+    text-decoration: none;
+    padding-left: 200px;
+    font-size: 25px;
+    color: crimson;
+}
+
+.name:hover{
+    color: darkred;
+}
+
+.an{
+    padding: 0px;
+}
+
+.me{
+    
+    padding: 20px 200px 0px;
+    font-size: 25px;
+    
+}
+
+.ne{
+    text-decoration: none;
+    color: dimgray;
+    font-weight: 900;
+    margin-left: 1px;
+    font-size: 18px;
+}
+
+.ne:hover{
+    color: crimson;
+}
+
+.sunkanmi{
+    width: 800px;
+    height: 330px;
+    background-color: whitesmoke;
+    margin-left: 200px;
+    margin-top: 70px;
+}
+
+.mi{
+    padding: 45px;
+    font-size: 50px;
+
+}
+
+.email{
+    padding: 40px;
+    font-weight: 600;
+}
+
+.mum{
+    margin-left: 40px;
+    width: 35vw;
+    height: 50px;
+    border: 2px solid rgba(0, 0, 0, 0.315);
+}
+
+.sabigirl{
+    padding: 20px;
+    border-radius: 30px;
+    font-size: 20px;
+    background-color: crimson;
+    color: white;
+    border: none;
+}
+
+.sabigirl:hover{
+    border: 3px solid white;
+    outline: 4px solid crimson;
+}
+
+.pad{
+    padding: 30px 240px;
+    font-size: 22px;
+    /* font-weight: 400; */
+}
+
+.pad2{
+    text-decoration: none;
+    color: crimson;
+}
+
+.pad2:hover{
+    color: darkred;
+}
+
+.pam{
+    margin-left: 60px;
+}
+
+.class14{
+    border-top: 2px solid grey;
+    width: 47%;
+    margin-top: 6px;
+    margin-left: 200px;
+    color: whitesmoke;
+    /* padding: 200px 200px; */
+}
+
+.fe{
+    text-decoration: none;
+    color: dimgray;
+    font-weight: 900;
+    margin-left: 1px;
+    font-size: 18px;
+}
+
+.uch{
+margin-left: 710px;
+margin-top: 40px;
+}
+
+.uu{
+    text-decoration: none;
+    color: crimson;
+}
+
+.iamthere{
+    width: 100vw;
+    height: 650px;
+    margin-top: 75px;
+    background-color: black;
+    padding: 45px 150px;
+padding-bottom: 0px;
+}
+
+.card{
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: crimson;
+    font-size: 40px;
+    font-weight: 400;
+    gap: 10px;
+}
+
+
+.yeah{
+    margin-left: 700px;
+    position: relative;
+    top: -60px;
+    list-style-type: none;
+    line-height: 1.7;
+    text-decoration: underline;
+    color: white;
+    font-size: 18px;
+    
+}
+
+.yeah:hover{
+    color: crimson;
+}
+
+.yeah1{
+    margin-left: 1000px;
+    position: relative;
+    top: -187px;
+    list-style-type: none;
+    line-height: 1.7;
+    text-decoration: underline;
+    color: white;
+    font-size: 18px;
+}
+
+.yeah1:hover{
+    color: crimson;
+}
+
+.yeah2{
+    margin-left: 1300px;
+    position: relative;
+    top: -340px;
+    list-style-type: none;
+    line-height: 1.7;
+    text-decoration: underline;
+    color: white;
+    font-size: 18px;
+}
+
+.yeah2:hover{
+    color: crimson;
+}
+
+
+.letstalk{
+    margin-left: 700px;
+    position: relative;
+    top: -60px;
+    list-style-type: none;
+    line-height: 1.7;
+    text-decoration: underline;
+    font-size: 18px;
+    color: yellow;
+}
+
+.letstalk:hover{
+    color: crimson;
+}
+
+.atlast{
+    color: grey;
+}
+
+.atlasty{
+    color: grey;
+    margin-left: 700px;
+    position: relative;
+    top: -70px;
+
+}
+
+.hmm{
+text-decoration: underline;
+color: grey;
+}
+
+.hmm:hover{
+    color: crimson;
+}
+
+.hi{
+    text-decoration: none;
+    color: white;
+}
+
+.hi1{
+    text-decoration: none;
+    color: gray;
+}
